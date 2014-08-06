@@ -2,5 +2,7 @@
 
 * [[Time series]]
 
+* [[Registry]]
+
 # Messaging
 
