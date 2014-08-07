@@ -1,0 +1,38 @@
+Messages are exchanged between the different components of the system.
+
+# General rules
+* A ̀`from` : Who sent this
+* A `to` : Who should receive this
+* A `call` : What kind of request or information are we conveying
+
+The chosen addresses should be `type of component`**/**`hostname`**/**`sub identifier`
+
+### On a network connection
+    {
+      "from":"receivers/xps",
+      "to":"events"
+      "call":"device_connected",
+      "connection_id":"1059",
+      "source":"127.0.0.1:32877",
+    }
+
+### On a device identification
+    {
+      "from": "receivers/xps",
+      "to": "events"
+      "call": "device_identified",
+      "connection_id": "1",
+      "device_id": "f042aa92-b965-80ab-a832-6d4b878f3d33",
+      "source": "127.0.0.1:40027",
+    }
+
+### On a device disconnection
+    {
+      "from": "receivers/xps",
+      "to": "events"
+      "call": "device_disconnected",
+      "connection_duration": "3",
+      "connection_id": "1",
+      "device_id": "f042aa92-b965-80ab-a832-6d4b878f3d33",
+      "source": "127.0.0.1:40027",
+    }
