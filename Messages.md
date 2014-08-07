@@ -6,7 +6,7 @@ Messages are exchanged between the different components of the system.
 * A `to` : Who should receive this
 * A `call` : What kind of request or information are we conveying
 
-## Adresses
+## Addresses
 The chosen addresses should be `type of component`**/**`hostname`**/**`sub identifier`
 
 Known addresses are:
