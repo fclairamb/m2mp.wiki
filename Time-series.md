@@ -2,7 +2,9 @@ Two tables:
 
 ### timeseries
 
-Contains the raw data. Is indexed by id and date.
+Contains the raw data. It is indexed by id and date and sorted by the time. The date is only used for database organization.
+
+The time is actually a complete time (containing the date) in UUID format. Thus being unique at every insertion.
 
     CREATE TABLE timeseries (
       id text,
