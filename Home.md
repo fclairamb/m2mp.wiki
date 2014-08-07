@@ -10,6 +10,8 @@ Everything is organized around a simple and extensible database.
 
 Messaging is used between the different components of the system. Everything is done through a NSQ server.
 
+* [[Messages]]
+
 
 # Protocol
 
