@@ -11,6 +11,8 @@ The chosen addresses should be `type of component`**/**`hostname`**/**`sub ident
 
 Known addresses are:
 * receivers
+* events
+
 
 # Device handling
 ### On a network connection
@@ -44,9 +46,10 @@ Known addresses are:
     }
 
 # Receiver management
+### When a new receiver arrives
     {
       "from":"receivers/xps",
       "to":"events",
       "call":"new_receiver",
       "tcp_port":"3000"
-   }
+    }
