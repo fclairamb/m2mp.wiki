@@ -1,3 +1,6 @@
+# Architecture
+
+
 # Database
 
 Everything is organized around a simple and extensible database.
