@@ -1,4 +1,3 @@
-
 ## Core
 The registry is composed of nodes which contains some data and some children. Children are stored as a separate entities as their list might be huge.
 
@@ -30,6 +29,8 @@ The metadata is handled in the standard registry path corresponding to this bina
 * `fname` : Name of the file
 * `ftype` : Mimetype of the file
 * `fok` : To report the file is valid (writing finished)
+
+The default block size should probably set to something like 512KB.
 
 The core data is handled by this table:
 
