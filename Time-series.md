@@ -1,6 +1,6 @@
 Two tables:
 
-### timeseries
+### Timeseries data
 
 Contains the raw data. It is indexed by id and date and sorted by the time. The date is only used for database organization.
 
@@ -15,7 +15,7 @@ The time is actually a complete time (containing the date) in UUID format. Thus 
       PRIMARY KEY ((id, date), time)
     )
 
-### timeseries_index
+### Timeseries index
 
 Contains the index of the raw data. It's necessary to allow to find which date to start from for any given id.
 
