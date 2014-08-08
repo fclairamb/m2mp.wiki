@@ -18,7 +18,7 @@ Messaging is used between the different components of the system. Everything is 
 
 # Protocol
 
-The M2MP protocol is a simple and extensible protocol used on some devices.
+The M2MP protocol is an extendable protocol used on some devices.
 
 * [[M2MP protocol]]
 
