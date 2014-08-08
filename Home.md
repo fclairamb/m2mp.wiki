@@ -6,7 +6,6 @@
 Everything is organized around a simple and extensible database.
 
 * [[Registry]] : For pretty much everything
-
 * [[Time series]] : For devices and general events data
 
 # Messaging
