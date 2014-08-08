@@ -1,4 +1,3 @@
-
 # Motivations
 * Transmit and receive in real-time
 * Transmit as few data as possible
@@ -14,8 +13,8 @@ So the basic ideas are to :
 We send these kind of frames :
 * Identification frames
 * Channel name to id definition
-* Data transmission of single byte arrays (Byte[]).
-* Data transmission of two-dimentionnal byte arrays (Byte[][]).
+* Data transmission of single byte arrays (`byte[]`).
+* Data transmission of two-dimentionnal byte arrays (`byte[][]`).
 
 
 # The protocol
@@ -93,7 +92,7 @@ For 65 535 octets to 4 294 967 294 sized data messages :
     [ 1 ] { 0x03 } // where 3 is the id of the channel
     [ 5 ] { 0x01, 0x02, 0x03, 0x04, 0x05 } // data transmitted on the channel
 
-For data arrray transmission, it’s the same except frame header are 0×22, 0×42, 0×62 instead of 0×21, 0×41, 0×61. If you transmit data array like this one Byte[][] data = { { 0×01, 0×02 }, { 0×03, 0×04, 0×05 }, { 0×06, 0×07, 0×08, 0×09 } } :
+For data arrray transmission, it’s the same except frame header are 0×22, 0×42, 0×62 instead of 0×21, 0×41, 0×61. If you transmit data array like this one `byte[][] data = { { 0×01, 0×02 }, { 0×03, 0×04, 0×05 }, { 0×06, 0×07, 0×08, 0×09 } }` :
 
     [ 1 ] { 0x22 } // one byte sized data transmission frame header
     [ 1 ] { 0x0D } // size of the data
