@@ -11,7 +11,7 @@ The chosen addresses should be `type of component`**/**`subtype_hostname`**/**`s
 
 Known topics are:
 * receivers
-** m2mp
+ * m2mp
 * events
 
 
