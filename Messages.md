@@ -11,10 +11,10 @@ Messages are exchanged between the different components of the system.
 The chosen addresses should be `type of component`**/**`subtype_hostname`**/**`sub identifier`
 
 Known topics are:
-* receivers
- * m2mp
 * events
 * storage
+* receivers
+ * m2mp
 * converters
  * m2mp
 
