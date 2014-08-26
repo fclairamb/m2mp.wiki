@@ -59,6 +59,7 @@ Known topics are:
 # New data storage
 ### Data storage
 Most of the MQ communications will be about time serie data storage. It could be done directly by the receiver but it's easier for safe handling of data to do it on queues.
+
 Request to store data will be done like that:
 
     {
