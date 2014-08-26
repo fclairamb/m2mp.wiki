@@ -1,7 +1,7 @@
 Messages are exchanged between the different components of the system.
 
 # General rules
-## Messaging fiedls
+## Messaging fields
 * A ̀`from` : Who sent this
 * A `to` : Who should receive this
 * A `call` : What kind of request or information are we conveying
