@@ -60,13 +60,13 @@ Known topics are:
 ### Data storage
 Most of the MQ communications will be about time serie data storage. It could be done directly by the receiver but it's easier for safe handling of data to do it on queues.
 Request to store data will be done like that:
-{
-  "from":"receiver/xps",
-  "to":"storage",
-  "call":"store_ts",
-  "data": {
-    "key": "dev-a7ea6936-8dc9-4fc4-b62b-7e5d2f00c69b",
-    "time_uuid": "611c30d8-2cd0-11e4-aede-b4b67644b786"
-    "content": {"my-key":"my-value"}
-  }
-}
+    {
+      "from":"receiver/xps",
+      "to":"storage",
+      "call":"store_ts",
+      "data": {
+        "key": "dev-a7ea6936-8dc9-4fc4-b62b-7e5d2f00c69b",
+        "time_uuid": "611c30d8-2cd0-11e4-aede-b4b67644b786"
+        "content": {"my-key":"my-value"}
+      }
+    }
