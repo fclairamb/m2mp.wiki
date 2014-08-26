@@ -14,6 +14,9 @@ Known topics are:
 * receivers
  * m2mp
 * events
+* storage
+* converters
+ * m2mp
 
 
 # Device handling
