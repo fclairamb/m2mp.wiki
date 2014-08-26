@@ -1,5 +1,13 @@
 All these data types are protocol agnostic. It's what any kind of receiver should provide as final data type.
 
+Additionally to the described fields above, all stored data types must included:
+
+* A key : what is this data about, usually a device identifier
+* A type : what is this data
+* A time : UUID of the time of data
+
+The time should be the time should be related to when the data was actually acquired for most cases, but it can be when the data was received on the server, on when it was transmitted from a device, etc.
+
 ## Location
 type: `sen:loc`
 
@@ -28,3 +36,24 @@ Example:
 
     type=sen:adc:1
     {"value":1500}
+
+## Server related data
+### Device identified
+type: `_server:device_identified`
+
+This can be considered as the "connection" from the device to the server. It's actually the identification as the device might have connected several seconds before transmitting its identification request.
+
+Fields:
+
+* receiver: Name of the receiver
+* connection_id : Id of the connection on the server
+
+### Device disconnected
+type: `_server:device_disconnected`
+Fields:
+
+* receiver: Name of the receiver
+* connection_id : Id of the connection to the server
+* connection_duration : Duration in the second of the connection to the server. 
+
+The `connection_duration` is calculated from the actual TCP connection. It is not the time elapsed between `_server:device_identified` and `_server:device_disconnected`.
