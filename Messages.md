@@ -56,7 +56,7 @@ Known topics are:
       "_from":"receivers/xps",
       "_to":"events",
       "_call":"new_receiver",
-      "tcp_port":"3000"
+      "tcp_port":3000
     }
 
 # New data storage
