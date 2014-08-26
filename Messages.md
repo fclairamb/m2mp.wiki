@@ -44,7 +44,7 @@ Known topics are:
       "_from": "receivers/xps",
       "_to": "events"
       "_call": "device_disconnected",
-      "connection_duration": "3",
+      "connection_duration": 3,
       "connection_id": "1",
       "device_id": "f042aa92-b965-80ab-a832-6d4b878f3d33",
       "source": "127.0.0.1:40027",
