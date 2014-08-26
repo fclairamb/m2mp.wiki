@@ -50,6 +50,7 @@ Fields:
 
 ### Device disconnected
 type: `_server:device_disconnected`
+
 Fields:
 
 * receiver: Name of the receiver
@@ -57,3 +58,41 @@ Fields:
 * connection_duration : Duration in the second of the connection to the server. 
 
 The `connection_duration` is calculated from the actual TCP connection. It is not the time elapsed between `_server:device_identified` and `_server:device_disconnected`.
+
+### Device ping
+type: `_server:device_ping`
+
+Fields:
+
+* receiver: Name of the receiver
+* connection_id : Id of the connection to the server
+
+### Device pong
+type: `_server:device_ping`
+
+Fields:
+
+* receiver: Name of the receiver
+* connection_id : Id of the connection to the server
+
+### Network dump
+
+Network dump can be used to diagnose communication issues with a device.
+
+#### Received data
+type: `_server:dump_received`
+
+Fields:
+
+* receiver: Name of the receiver
+* connection_id : Id of the connection to the server
+* data : hex data of byte arrays received
+
+#### Sent data
+type: `_server:dump_sent`
+
+Fields:
+
+* receiver: Name of the receiver
+* connection_id : Id of the connection to the server
+* data : hex data of byte arrays received
