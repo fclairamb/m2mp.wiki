@@ -68,7 +68,7 @@ Fields:
 * connection_id : Id of the connection to the server
 
 ### Device pong
-type: `_server:device_ping`
+type: `_server:device_pong`
 
 Fields:
 
@@ -80,19 +80,11 @@ Fields:
 Network dump can be used to diagnose communication issues with a device.
 
 #### Received data
-type: `_server:dump_received`
+type: `_server:dump`
 
 Fields:
 
 * receiver: Name of the receiver
 * connection_id : Id of the connection to the server
 * data : hex data of byte arrays received
-
-#### Sent data
-type: `_server:dump_sent`
-
-Fields:
-
-* receiver: Name of the receiver
-* connection_id : Id of the connection to the server
-* data : hex data of byte arrays received
+* from: "`c`" for client, "`s`" for server
