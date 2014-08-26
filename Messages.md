@@ -69,10 +69,10 @@ Request to store data will be done like that:
       "_from":"receiver/xps",
       "_to":"storage",
       "_call":"store_ts",
+      "key": "dev-a7ea6936-8dc9-4fc4-b62b-7e5d2f00c69b",
+      "date_uuid": "611c30d8-2cd0-11e4-aede-b4b67644b786",
       "data": {
-        "key": "dev-a7ea6936-8dc9-4fc4-b62b-7e5d2f00c69b",
-        "date_uuid": "611c30d8-2cd0-11e4-aede-b4b67644b786"
-        "content": {"my-key":"my-value"}
+        "my-key":"my-value"
       }
     }
 
