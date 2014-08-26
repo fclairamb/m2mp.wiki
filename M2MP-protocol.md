@@ -6,9 +6,9 @@
 # Basics
 So the basic ideas are to :
 * Keep a TCP connection open all the time by sending regular keep-alive frames.
-* Define named channels that are only transmitted once
+* Define named channels that are only transmitted once (to reduce data consumption)
 * Send byte array, and two-dimensionnal byte arrays on these channels
-* We rely on the TCP protocol for packet checksuming, packet ordering and every little things it does very well.
+* We rely on the TCP protocol for packet checksuming, packet ordering and every little things it does very well
 
 We send these kind of frames :
 * Identification frames
