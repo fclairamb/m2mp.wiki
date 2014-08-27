@@ -68,7 +68,7 @@ Fields:
 * connection_id : Id of the connection to the server
 * connection_duration : Duration in the second of the connection to the server. 
 
-The `connection_duration` is calculated from the actual TCP connection. It is not the time elapsed between `_server:device_identified` and `_server:device_disconnected`.
+The `connection_duration` is calculated from the actual TCP connection. It is not the time elapsed between `device_identified` and `device_disconnected`.
 
 ### Device ping
 type: `_server`
@@ -80,7 +80,7 @@ Fields:
 * connection_id : Id of the connection to the server
 
 ### Device pong
-type: `_server:device`
+type: `_server`
 
 Fields:
 
