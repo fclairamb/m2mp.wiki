@@ -39,20 +39,31 @@ Example:
 
 ## Server related data
 ### Device identified
-type: `_server:device_identified`
+type: `_server`
 
 This can be considered as the "connection" from the device to the server. It's actually the identification as the device might have connected several seconds before transmitting its identification request.
 
 Fields:
+* type: device_identified
+* receiver: Name of the receiver
+* connection_id : Id of the connection on the server
 
+### Device connected
+type: `_server`
+
+This is when the device connected. It's actually saved after it was identified by the server.
+
+Fields:
+* type: device_connected
 * receiver: Name of the receiver
 * connection_id : Id of the connection on the server
 
 ### Device disconnected
-type: `_server:device_disconnected`
+type: `_server`
 
 Fields:
 
+* type: device_disconnected
 * receiver: Name of the receiver
 * connection_id : Id of the connection to the server
 * connection_duration : Duration in the second of the connection to the server. 
@@ -60,18 +71,20 @@ Fields:
 The `connection_duration` is calculated from the actual TCP connection. It is not the time elapsed between `_server:device_identified` and `_server:device_disconnected`.
 
 ### Device ping
-type: `_server:device_ping`
+type: `_server`
 
 Fields:
 
+* type: device_ping
 * receiver: Name of the receiver
 * connection_id : Id of the connection to the server
 
 ### Device pong
-type: `_server:device_pong`
+type: `_server:device`
 
 Fields:
 
+* type: device_pong
 * receiver: Name of the receiver
 * connection_id : Id of the connection to the server
 
@@ -80,10 +93,11 @@ Fields:
 Network dump can be used to diagnose communication issues with a device.
 
 #### Received data
-type: `_server:dump`
+type: `_server`
 
 Fields:
 
+* type: tcpdump
 * receiver: Name of the receiver
 * connection_id : Id of the connection to the server
 * data : hex data of byte arrays received
