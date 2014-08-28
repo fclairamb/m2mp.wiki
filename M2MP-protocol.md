@@ -151,6 +151,12 @@ When stopped :
     [ 4 ] Latitude : Float
     = 12 bytes
 
+When no location could be found yet:
+
+    [ 4 ] Timestamp : UInt32 (since 1970 or 2009 if you wish)
+    [ 1 ] Nomber of satellites : Uint8
+    = 5 bytes
+
 Battery Percentage :
 
     [ 1 ] Percentage (Byte)
