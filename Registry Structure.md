@@ -19,6 +19,7 @@ Placed at `/user/<uuid>/XXX`
 | --------------------- | ------------------------- |
 | `domain`              | Domain's UUID of the user |
 | `name`                | Name of the user          |
+| `display_name`        | Display name              |
 | `distributor`         | Distributor               |
 
 ## Settings
@@ -43,11 +44,12 @@ Placed at `/user/<uuid>/settings/XXX`
 
 Placed at `/device/<uuid>/XXX`
 
-| Path       | Description          |
-| ---------- | -------------------- |
-| `ident`    | Identification       |
-| `owner`    | User UUID            |
-| `domain`   | Domain UUID          |
+| Path                  | Description          |
+| --------------------- | -------------------- |
+| `ident`               | Identification       |
+| `owner`               | User UUID            |
+| `domain`              | Domain UUID          |
+| `display_name`        | Display name         |
 
 # Distributor
 
@@ -61,7 +63,8 @@ Placed at `/device/<uuid>/XXX`
 
 * Placed at `/distributor/<uuid>`
 
-| Path       | Description              |
-| ---------- | ------------------------ |
-| `owner`    | UUID of the owner user   |
-| `name`     | Name of the distributor  |
+| Path           | Description              |
+| -------------- | ------------------------ |
+| `owner`        | UUID of the owner user   |
+| `name`         | Name of the distributor  |
+| `display_name` | Display name             |
