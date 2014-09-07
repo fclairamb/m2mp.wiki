@@ -5,7 +5,7 @@
 
 Everything is organized around a simple and extensible database.
 
-* [[Registry]] : For pretty much everything
+* [[Registry]] and [[Registry structure]] : For pretty much everything
 * [[Time series]] : For devices and general events data
 * [[Time series data types]] : The different kinds of data that can be stored as time-serie data
 
