@@ -9,6 +9,7 @@ The node:
       values map<text, text>,
       PRIMARY KEY ((path))
     )
+    CREATE INDEX registrynode_status_idx ON registrynode (status);
 
 The node children list:
 
