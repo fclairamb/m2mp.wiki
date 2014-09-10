@@ -8,7 +8,7 @@ The node:
       status int,
       values map<text, text>,
       PRIMARY KEY ((path))
-    )
+    );
     CREATE INDEX registrynode_status_idx ON registrynode (status);
 
 The node children list:
@@ -17,7 +17,7 @@ The node children list:
       path text,
       name text,
       PRIMARY KEY ((path), name)
-    )
+    );
 
 ## Registry data
 
@@ -40,4 +40,4 @@ The core data is handled by this table:
       block int,
       data blob,
       PRIMARY KEY ((path), block)
-    )
+    );
