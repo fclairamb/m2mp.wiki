@@ -3,10 +3,19 @@
 We are using cassandra to have a robust and distributed database. In a registry node, we can have a very high number of children but a limited number of properties. When we cannot estimate the maximum number of values we can have it's better to define them as subnode 
 
 # Domain
+
+A domain is the entity corresponding to a group of users. It must match the regex rule "`[a-z0-9]`".
+
+For each user, an (internal) domain is created by default, it is named `user_<userName>`.
+
+**Registry rules:**
 * Placed at `/domain/<uuid>`
 * Referenced by `/domain/by-name/<name>['id']=<uuid>`
+* Referenced by `/user/<user uuid>['domain']`
 
 # User
+
+**Registry rules:**
 * Placed at `/user/<uuid>`
 * Referenced by `/user/by-name/<name>['id']=<uuid>`
 * Referenced by `/domain/<domain uuid>/users/<uuid>/`
