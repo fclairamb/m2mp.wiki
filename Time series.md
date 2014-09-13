@@ -13,7 +13,7 @@ The time is actually a complete time (containing the date) in UUID format. Thus 
       data text,
       type text,
       PRIMARY KEY ((id, date), time)
-    );
+    ) WITH CLUSTERING ORDER BY (time DESC);
 
 ### Timeseries index
 
@@ -24,4 +24,4 @@ Contains the index of the raw data. It's necessary to allow to find which date t
       type text,
       date text,
       PRIMARY KEY ((id, type), date)
-    );
+    ) WITH CLUSTERING ORDER BY (date DESC);
