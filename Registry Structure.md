@@ -24,12 +24,12 @@ For each user, an (internal) domain is created by default, it is named `user_<us
 
 Placed at `/user/<uuid>/XXX`
 
-| Key                   | Description               |
-| --------------------- | ------------------------- |
-| `domain`              | Domain's UUID of the user |
-| `name`                | Name of the user          |
-| `display_name`        | Display name              |
-| `distributor`         | Distributor               |
+| Key                   | Description                            |
+| --------------------- | -------------------------------------- |
+| `domain`              | UUID of the domain the user belongs to |
+| `name`                | Name of the user                       |
+| `display_name`        | Display name                           |
+| `distributor`         | Distributor UUID                       |
 
 ## Settings
 
