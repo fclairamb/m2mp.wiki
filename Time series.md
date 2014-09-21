@@ -1,4 +1,4 @@
-Two tables:
+Two cassandra column families:
 
 ### Timeseries data
 
