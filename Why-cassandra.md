@@ -1,7 +1,7 @@
 Why was cassandra chosen as the database backend ?
 
 ## Pros
-* It is super simple to use, synchronize between hosts 
+* It is super simple to use in a multi-hosts / multi-datacenter environment
 * It is relatively fast
 * It is easy to repair / backup / restore
 * I have used it for years without any major issue
