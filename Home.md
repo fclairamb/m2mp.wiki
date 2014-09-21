@@ -8,7 +8,7 @@ The general architecture is made to be avoid single point of failure, so that it
 
 Everything is organized around a simple and extensible [[cassandra|Why cassandra]] database.
 
-There are the main column families of this database:
+These are the main column families of this database:
 * [[Registry]] and [[registry structure]] : For pretty much everything
 * [[Time series]] and [[time series data types]]: For devices and general time-related events
 
