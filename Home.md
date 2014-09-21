@@ -9,9 +9,8 @@ The general architecture is made to be avoid single point of failure, so that it
 Everything is organized around a simple and extensible database.
 
 There are the main column families of this database:
-* [[Registry]] and [[Registry structure]] : For pretty much everything
-* [[Time series]] : For devices and general events data
-* [[Time series data types]] : The different kinds of data that can be stored as time-serie data
+* [[Registry]] and [[registry structure]] : For pretty much everything
+* [[Time series]] and [[time series data types]]: For devices and general time-related events
 
 # Messaging
 
