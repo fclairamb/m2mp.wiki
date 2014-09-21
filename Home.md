@@ -4,6 +4,11 @@ The general architecture is made to be avoid single point of failure, so that it
 
 ![General architecture](http://i.mivi.fr/d7714b83fc57cbe7dab169f313ca779084abac08.x.900.png)
 
+# Languages
+* The core system is built in [[Go|Why Go]].
+* The current web interface is in [[JSF/Java|Why java]].
+* Some checkup and conversion tools are built in python.
+
 # Database
 
 Everything is organized around a simple and extensible [[cassandra|Why cassandra]] database.
@@ -31,7 +36,7 @@ They both support:
 * Transmission of generic data
 * Real-time settings and commands transmission
 
-Some implementations:
+Some sample client implementations:
 * M2MP
  * [C](https://github.com/fclairamb/m2mp-client-c)
  * [Go](https://github.com/fclairamb/m2mp/tree/master/go/m2mp-client)
