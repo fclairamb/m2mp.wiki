@@ -1,5 +1,8 @@
 # Architecture
 
+The general architecture is made to be avoid single point of failure, so that it can resist any kind of data-center failure. It uses cassandra for storing all the data and NSQ for handling the real-time events. In the end it looks a little bit like that:
+
+![General architecture](http://i.mivi.fr/23f112d7fbd84a099546c19ce1d79f8eb2ecdc3a.x.900.png)
 
 # Database
 
