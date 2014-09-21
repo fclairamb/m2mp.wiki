@@ -6,7 +6,7 @@ Why was cassandra chosen as the database backend ?
 * It is easy to repair / backup / restore
 * I have used it for years without any major issue
 * It is perfect for a simple multi-datacenter M2M scenario:
-![](http://i.mivi.fr/a1232ee14749083d55a3e9ec79ae92d9c6e19a2c.x.900.png)
+![](http://i.mivi.fr/abe2ada33aa776e9d266eea2a7a248e14b10bd95.x.900.png)
 Please note that the dashed blocks are not related to cassandra but NSQ.
 
 ## Cons / Known issues
