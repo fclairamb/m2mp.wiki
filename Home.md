@@ -6,7 +6,7 @@ The general architecture is made to be avoid single point of failure, so that it
 
 # Database
 
-Everything is organized around a simple and extensible database.
+Everything is organized around a simple and extensible [[cassandra|Why cassandra]] database.
 
 There are the main column families of this database:
 * [[Registry]] and [[registry structure]] : For pretty much everything
