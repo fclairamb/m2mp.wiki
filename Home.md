@@ -19,13 +19,22 @@ Messaging is used between the different components of the system. Everything is 
 * [[Messages]]
 
 
-# Protocol
+# Protocols
 
-The M2MP protocol is an extendable protocol used on some devices.
+There are two protocols supported as-is by the system:
 
-* [[M2MP protocol]]
+* The [[M2MP protocol]] is a binary, bandwidth efficient protocol
+* The [[ALIP protocol]] is a text based, simple protocol
+
+They both support:
+* Transmission of location-specific data in a bandwidth-optimized way
+* Transmission of generic data
+* Real-time settings and commands transmission
 
 Some implementations:
-* [C](https://github.com/fclairamb/m2mp-client-c)
-* [Go](https://github.com/fclairamb/m2mp/tree/master/go/m2mp-client)
-* [TC65i java](https://github.com/fclairamb/tc65lib/tree/master/tc65lib/src/org/javacint/control/m2mp)
+* M2MP
+ * [C](https://github.com/fclairamb/m2mp-client-c)
+ * [Go](https://github.com/fclairamb/m2mp/tree/master/go/m2mp-client)
+ * [TC65i java](https://github.com/fclairamb/tc65lib/tree/master/tc65lib/src/org/javacint/control/m2mp)
+* ALIP
+ * [Go](https://github.com/fclairamb/m2mp/tree/master/go/client-alip)
