@@ -20,6 +20,8 @@ For each user, an (internal) domain is created by default, it is named `user_<us
 * Referenced by `/user/by-name/<name>['id']=<uuid>`
 * Referenced by `/domain/<domain uuid>/users/<uuid>/`
 
+* Any newly created user should be the owner and admin of a `user-<username>` domain. Others users can be added to this domain name afterwards.
+
 ## Properties
 
 Placed at `/user/<uuid>/XXX`
