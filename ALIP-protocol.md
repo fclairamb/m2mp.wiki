@@ -56,6 +56,16 @@ The time can be fetched from the server in the unix timestamp format, which is t
     --> T
     <-- T <time>
 
+## Acknowledge
+Can be used to:
+- Make sure the server received everything
+- Wake up the connection (every 15 minutes)
+
+    --> A <anything>
+    <-- B <anything>
+
+
+
 ## Error
 If an error occurs, a message will be sent with the following form
 
