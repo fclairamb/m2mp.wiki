@@ -47,6 +47,14 @@ Alarm         | `Ala`            | `0` when not used, `1` when triggered
 Temperature   | ̀`T`              | Temperature
 ADC <nb>      | `A<nb>`          | ADC <nb> value
 
+### Date format
+
+## Getting time
+
+The time can be fetched from the server in the unix timestamp format, which is the number of second since 01/01/1970 00:00:00, using the `T` command:
+
+    --> T
+    <-- T <time>
 
 ## Error
 If an error occurs, a message will be sent with the following form
