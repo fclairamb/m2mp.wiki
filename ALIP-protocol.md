@@ -58,13 +58,39 @@ The time can be fetched from the server in the unix timestamp format, which is t
 
 ## Acknowledge
 Can be used to:
-- Make sure the server received everything
-- Wake up the connection (every 15 minutes)
+* Make sure the server received everything
+* Wake up the connection (every 15 minutes)
+
+An acknowledge has the following format:
 
     --> A <anything>
     <-- B <anything>
 
+It works both ways. 
 
+## Commands management
+
+A command is sent from the server like this:
+
+    <-- C <id> <command>
+
+Then the client has to acknowledge it before executing it:
+
+    --> C A <id>
+
+Commands that should be supported are:
+* restart
+* update [<url>]
+
+## Settings management
+
+Settings are sent from the server like this:
+
+    <-- S S <name> <value>
+
+And then the client acknowledges them:
+
+    --> S A <name> <value>
 
 ## Error
 If an error occurs, a message will be sent with the following form
