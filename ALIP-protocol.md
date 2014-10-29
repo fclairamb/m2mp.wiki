@@ -139,3 +139,34 @@ It can also be sent on the client side:
    --> ERR <error message>
 
 In which case, it will appear in the data of the device.
+
+## Disconnection
+A client can simply drop the connection if it needs to. To make sure last data was acknowledge, it should always sent an ack message.
+
+A client can also issue a clean disconnection with a reason for disconnecting with a `QUIT` command, for example in an OTAP scenario, it should look something like this:
+
+    <-- C 1 update
+    --> C A 1
+    --> QUIT I have to restart
+    <-- QUIT bye bye
+ 
+# Debugging
+
+For debugging, some additional commands have been added:
+
+## Last data
+It is possible to see the last data stored on the server with the `DB LAST` command, it should look something like this:
+
+    --> DB LAST
+    <-- BEGIN LAST
+    <-- 2014-10-29 00:01:56.009393832 +0000 UTC,              _server, {"connection_id":"91","source":"127.0.0.1:28924","type":"device_identified"}
+    <-- 2014-10-29 00:01:52.000250052 +0000 UTC,              _server, {"connection_id":"91","source":"127.0.0.1:28924","type":"device_connected"}
+    <-- 2014-10-28 22:38:44.000825582 +0000 UTC,              _server, {"connection_duration":8,"connection_id":"79","source":"81.65.196.69:33878","type":"device_disconnected"}
+    <-- 2014-10-28 22:38:39.009768936 +0000 UTC,              _server, {"connection_id":"79","source":"81.65.196.69:33878","type":"device_identified"}
+    <-- 2014-10-28 22:38:35.006798438 +0000 UTC,              _server, {"connection_id":"79","source":"81.65.196.69:33878","type":"device_connected"}
+    <-- END
+
+## Connection source
+
+    --> DB SOURCE
+    <-- DB SOURCE <ip>:<port> <id on the server side>
