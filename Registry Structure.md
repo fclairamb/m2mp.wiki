@@ -18,7 +18,7 @@ For each user, an (internal) domain is created by default, it is named `user_<us
 **Registry rules:**
 * Placed at `/user/<uuid>`
 * Referenced by `/user/by-name/<name>['id']=<uuid>`
-* Referenced by `/domain/<domain uuid>/users/<uuid>/`
+* Referenced by `/domain/<domain uuid>/users[<uuid>]=''
 
 * Any newly created user should be the owner and admin of a `user-<username>` domain. Others users can be added to this domain name afterwards.
 
@@ -44,7 +44,7 @@ Placed at `/user/<uuid>/settings/XXX`
 # Device
 * Placed at `/device/<uuid>`
 * Referenced by `/device/by-ident/<name>['id']=<uuid>`
-* Referenced by `/domain/<domain uuid>/devices/<uuid>/`
+* Referenced by `/domain/<domain uuid>/devices[<uuid>]=''
 * Settings are in `/device/<uuid>/settings[<setting name>]=<value>` 
 * Settings that are left to send `/device/<uuid>/settings-to-send[<setting-name>]=<value>`
 * Server settings are in `/device/<uuid>/server-settings`
