@@ -47,6 +47,7 @@ Placed at `/user/<uuid>/settings/XXX`
 * Referenced by `/domain/<domain uuid>/devices[<uuid>]=''
 * Settings are in `/device/<uuid>/settings[<setting name>]=<value>` 
 * Settings that are left to send `/device/<uuid>/settings-to-send[<setting-name>]=<value>`
+* Date of acknowledgement of the settings: `/device/<uuid>/settings-ack-time[<setting-name>]=date`
 * Server settings are in `/device/<uuid>/server-settings`
 * Commands are in `/device/<uuid>/commands[<uuid>]=<command>`
 * Status reports are in `/device/<uuid>/status[<status name>]=<value>`
