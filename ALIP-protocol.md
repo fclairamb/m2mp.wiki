@@ -59,7 +59,7 @@ The time can be fetched from the server in the unix timestamp format, which is t
     <-- T <time>
 
 ## Acknowledge
-Can be used to:
+Can be used, _once identified_, to:
 * Make sure the server received everything
 * Wake up the connection (every 15 minutes)
 
@@ -68,7 +68,7 @@ An acknowledge has the following format:
     --> A <anything>
     <-- B <anything>
 
-It works both ways. 
+It works both ways.
 
 ## Commands management
 
