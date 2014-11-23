@@ -35,21 +35,29 @@ Data dated with the current time (on the server side):
 
 Data dated with the device's time:
 
-    --> E <time> <type> <data>
+    --> E <date> <type> <data>
 
 ### Types of data
 
 Type          | Short identifier | Actual identifier | Data
 ------------- | ---------------- | ----------------- | ---------------------------
 Location      | `L`              | `sen:loc`         | `<latitude>,<longitude>[,<speed>[,<altitude>]]`
+Location      | `G`              | `sen:loc`         | `<date>,<latitude>,<longitude>[,speed[,altitude]]`
 Door          | `D`              | `sen:door`        | `0` for open / `1` for closed
 Alarm         | `Ala`            | `alarm`           | `0` when not used, `1` when triggered
-Temperature   | ̀`T`              | `sen:temp`        | Temperature
+Temperature   | `T`              | `sen:temp`        | Temperature
 ADC <nb>      | `A<nb>`          | `sen:adc:<nb>`    | ADC <nb> value
 
 Any other kind of sensor is accepted but will only be treated as a raw string value.
 
 ### Date format
+
+The format can be in:
+* unix timestamp
+* In format `YYmmddDDHHMMSS`
+* In format `YYYYmmddDDHHMMSS`
+
+Any of these formats can be differentiated on the server side.
 
 ## Getting time
 
