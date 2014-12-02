@@ -45,8 +45,11 @@ Location      | `L`              | `sen:loc`         | `<latitude>,<longitude>[,
 Location      | `G`              | `sen:loc`         | `<date>,<latitude>,<longitude>[,speed[,altitude]]`
 Door          | `D`              | `sen:door`        | `0` for open / `1` for closed
 Alarm         | `Ala`            | `alarm`           | `0` when not used, `1` when triggered
-Temperature   | `T`              | `sen:temp`        | Temperature
+Temperature   | `T`              | `sen:temp`        | Temperature in °C 
 ADC <nb>      | `A<nb>`          | `sen:adc:<nb>`    | ADC <nb> value
+Input <nb>    | `DI<nb>          | `sen:gpio:<nb>`   | GPIO <nb> input
+Version       | `VER`            | `sen:version`     | `<program>/<version of the program>`
+
 
 Any other kind of sensor is accepted but will only be treated as a raw string value.
 
