@@ -108,7 +108,7 @@ And then the client acknowledges them:
 
 If the client doesn't handle a setting, it has to report it:
 
-   --> S U <name>
+    --> S U <name>
 
 ### A setting is retrieved from the server
 
