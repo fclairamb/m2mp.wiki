@@ -3,7 +3,7 @@
 * Reduce the bandwidth consumption (but without the cost of adding complexity)
 
 The overall goal is  to allow any kind of low-cost device and any developer to communicate with server easily.
-
+->
 # Basics
 So the basic ideas are to :
 * Keep a TCP connection open all the time by sending periodic keep-alive frames.
@@ -147,7 +147,7 @@ It can be sent on the server side:
 
 It can also be sent on the client side:
 
-   --> ERR <error message>
+    --> ERR <error message>
 
 In which case, it will appear in the data of the device.
 
