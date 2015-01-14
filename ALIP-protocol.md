@@ -37,6 +37,12 @@ Data dated with the device's time:
 
     --> E <date> <type> <data>
 
+Data transmitted directly in JSON
+
+    --> J <date> <type> <JSON data>
+
+It is used to send special data or to replay old data to make demonstration.
+
 ### Types of data
 
 Type          | Short identifier | Actual identifier | Data
