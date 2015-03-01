@@ -2,7 +2,7 @@ Messages are exchanged between the different components of the system.
 
 # General rules
 ## Messaging fields
-* A ̀`_from` : Who sent this
+* A `_from` : Who sent this
 * A `_to` : Who should receive this
 * A `_call` : What kind of request or information are we conveying
 * A `_time` : At what time the message was **sent** 
