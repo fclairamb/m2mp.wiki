@@ -53,11 +53,13 @@ Door          | `D`              | `sen:door`        | `0` for open / `1` for cl
 Alarm         | `Ala`            | `alarm`           | `0` when not used, `1` when triggered
 Temperature   | `T`              | `sen:temp`        | Temperature in °C 
 ADC <nb>      | `A<nb>`          | `sen:adc:<nb>`    | ADC <nb> value
-Input <nb>    | `DI<nb>          | `sen:gpio:<nb>`   | GPIO <nb> input
+Input <nb>    | `DI<nb>`         | `sen:gpio:<nb>`   | GPIO <nb> input
 Version       | `VER`            | `sen:version`     | `<program>/<version of the program>`
-
+Listed sensor | `ls:<name>`      | `lsen:<name>`     | Anything
 
 Any other kind of sensor is accepted but will only be treated as a raw string value.
+
+Listed sensors are like any other sensors except that they become part of an automatically sensors list. This list is built to be requested by mobile webservices (and possible web pages).
 
 ### Date format
 
