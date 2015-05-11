@@ -7,7 +7,7 @@ The general architecture is made to be avoid single point of failure, so that it
 # Languages
 * The core system is built in [[Go|Why Go]].
 * Some checkup and conversion tools are built in python.
-* The original system was built in java. And some unpublished softwares are using the java components.
+* The original system was built in [[java|Why java]]. The web interface (which is not open-source) is in java.
 
 # Database
 
