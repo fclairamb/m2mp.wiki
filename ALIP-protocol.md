@@ -55,7 +55,7 @@ Temperature   | `T`              | `sen:temp`        | Temperature in °C
 ADC <nb>      | `A<nb>`          | `sen:adc:<nb>`    | ADC <nb> value
 Input <nb>    | `DI<nb>`         | `sen:gpio:<nb>`   | GPIO <nb> input
 Version       | `VER`            | `sen:version`     | `<program>/<version of the program>`
-Listed sensor | `ls:<name>`      | `lsen:<name>`     | Anything
+Listed sensor | `LS:<name>`      | `lsen:<name>`     | Anything
 
 Any other kind of sensor is accepted but will only be treated as a raw string value.
 
