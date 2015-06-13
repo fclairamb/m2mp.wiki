@@ -51,7 +51,8 @@ Location      | `L`              | `sen:loc`         | `<latitude>,<longitude>[,
 Location      | `G`              | `sen:loc`         | `<date>,<latitude>,<longitude>[,speed[,altitude]]`
 Door          | `D`              | `sen:door`        | `0` for open / `1` for closed
 Alarm         | `Ala`            | `alarm`           | `0` when not used, `1` when triggered
-Temperature   | `T`              | `sen:temp`        | Temperature in °C 
+Temperature   | `T`              | `sen:temp`        | Temperature in °C
+Fuel          | `F`              | `sen:fuel`        | Fuel in any unit
 ADC <nb>      | `A<nb>`          | `sen:adc:<nb>`    | ADC <nb> value
 Input <nb>    | `DI<nb>`         | `sen:gpio:<nb>`   | GPIO <nb> input
 Version       | `VER`            | `sen:version`     | `<program>/<version of the program>`
