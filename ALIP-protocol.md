@@ -6,9 +6,9 @@ The overall goal is  to allow any kind of low-cost device and any developer to c
 
 # Basics
 So the basic ideas are to :
-* Keep a TCP connection open all the time by sending periodic keep-alive frames.
 * Use a simple text protocol (similar to HTTP/SMTP/POP)
 * Make the messages as short as possibles
+* Keep a TCP connection open all the time by sending periodic keep-alive frames.
 * Unlike most text network protocols, it is asynchronous.
 
 # Protocol
