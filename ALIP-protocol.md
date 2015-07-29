@@ -190,8 +190,8 @@ You can get its size:
 
 Then you can download it:
 
-   --> F G <offset> <size>
-   <-- F G <offset> <data in hex>
+    --> F G <offset> <size>
+    <-- F G <offset> <data in hex>
 
 You can also get the CRC of a file:
 
