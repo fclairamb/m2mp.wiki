@@ -170,6 +170,60 @@ A client can also issue a clean disconnection with a reason for disconnecting wi
     --> C A 1
     --> QUIT I have to restart
     <-- QUIT bye bye
+
+## File download
+
+To download a file, you should first issue its name:
+
+    --> F N <file>
+    <-- F N <status>
+
+Status will be:
+
+* 1 for found
+* 0 for not existing
+
+You can get its size:
+
+    --> F S
+    <-- F S <size>
+
+Then you can download it:
+
+   --> F G <offset> <size>
+   <-- F G <offset> <data in hex>
+
+You can also get the CRC of a file:
+
+    --> F C <offset> <size>
+    <-- F C <offset> <size> <crc32>
+
+A sample file fetching communication would look like like this:
+
+We request a file named "file.bin":
+
+    --> F N file.bin
+    <-- F N 1
+
+We request its size:
+
+    --> F S
+    <-- F S 25
+
+We fetch the first 20 bytes:
+
+    --> F G 0 20
+    <-- F G 0 0102030405060708090A0102030405060708090A
+
+And then the next 20 bytes (but there are only 5 remaining):
+
+    --> F G 20 20
+    <-- F G 20 0102030405
+
+And we generate a CRC of the total (we ask for 40 bytes of CRC but it will be calculated on 25):
+
+    --> F C 0 40
+    <-- F C 0 40 A0A1A2A3
  
 # Debugging
 
