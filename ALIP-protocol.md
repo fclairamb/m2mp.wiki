@@ -1,4 +1,4 @@
-# Motivations
+# Motivations
 * Make a protocol as simple as possible into devices
 * Reduce the bandwidth consumption (but without the cost of adding complexity)
 
@@ -28,7 +28,7 @@ The device connects to the server, identifies itself and then is free to send an
 
 ## Data transmission
 
-### Data dating
+### Data dating
 Data dated with the current time (on the server side):
 
     --> D <type> <data>
@@ -107,7 +107,7 @@ Commands that should be supported are:
 
 ## Settings management
 
-### A setting a set from the server
+### A setting set from the server
 Settings are sent from the server like this:
 
     <-- S S <name> <value>
@@ -130,7 +130,7 @@ Response:
 
     --> S G <name> <value>
 
-### The server requests all settings
+### The server requests all settings
 
     <-- S GA
     --> S G <setting1> <value 1>
@@ -229,7 +229,7 @@ And we generate a CRC of the total (we ask for 40 bytes of CRC but it will be ca
 
 For debugging, some additional commands have been added:
 
-## Last data
+## Last data
 It is possible to see the last data stored on the server with the `DB LAST` command, it should look something like this:
 
     --> DB LAST
