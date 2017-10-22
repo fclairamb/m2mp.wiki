@@ -260,11 +260,13 @@ To acknowledge a command:
 
 In the future commands could algo be acknowledge as a group by sending an acknowledge request.
 
-# Gateway acting and sub equipements
+# Gateway behavior and sub equipements
+
 Any equipment can act as a gateway by encapsulating data of an sub-equipment in a channel name like this “_eq/[sub equipment identifier]” but this has never been used for the moment.
 
 Every packet coming from the sub-equipment is relayed to the server as a data packet.
 If the equipment, identified locally by “mac:112233445566″ sends an identification to the server, this will work like this :
+
 Subequipment to Equipment:
 
     [ 0x01 0x04 't' 'o' 't' 'o' ]
