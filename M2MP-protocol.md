@@ -1,10 +1,10 @@
-# Motivations
+# Motivations
 
 * Transmit and receive in real-time
 * Transmit as few data as possible
 * Send and receive any kind of data
 
-# Basics
+# Basics
 
 So the basic ideas are to :
 * Keep a TCP connection open all the time by sending regular keep-alive frames.
