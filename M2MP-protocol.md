@@ -1,9 +1,11 @@
 # Motivations
+
 * Transmit and receive in real-time
 * Transmit as few data as possible
 * Send and receive any kind of data
 
 # Basics
+
 So the basic ideas are to :
 * Keep a TCP connection open all the time by sending regular keep-alive frames.
 * Define named channels that are only transmitted once (to reduce data consumption)
@@ -68,6 +70,7 @@ This applies to both client to server and server to client communcation.
     [ 12 ] { 'c', 'h', 'a', 'n', 'n', 'e', 'l', ' ', 'n', 'a', 'm', 'e' } // the name of the channel : "channel name"
 
 ### Sending some data
+
 This applies to both client to server and server to client communcation.
 
 For 0 to 254 sized messages :
@@ -176,10 +179,12 @@ This is just to show how is working a sample communication
 On top of that
 
 # Higher levels
+
 On top of that, we have status and settings management specifications
 
 ## Settings management
-The server can get and set some settings on the “_set” channel.
+
+The server can get and set some settings on the `_set` channel.
 
 * If it’s a two-dimentionnal array and the first element is “s” (like “set”) it means that it sets some settings, the next elements will be “setting1=value1″, “setting2=value2″, etc.
 * If it’s a two-dimentionnal array and the first element is “g” (like “get”) it means that it needs the client to report the value of some settings, like “setting1″, “setting2″
@@ -237,6 +242,7 @@ Value changed on the client side
     <--("_set")-- { "c", "setting1=value1" }
 
 ### Capacities
+
 Previously, capacities where requested by server with the “?” message on the “_cap” channel but they are now handled through the standard status message and the “cap” parameter.
 
     --("_sta")--> { "g", "cap" }
