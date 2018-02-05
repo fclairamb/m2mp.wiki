@@ -1,4 +1,4 @@
-# Architecture
+# Architecture
 
 The general architecture is made to be avoid single point of failure, so that it can resist any kind of data-center failure. It uses [[cassandra|Why cassandra]] for storing all the data and [[NSQ|Why NSQ]] for handling the real-time events. In the end it looks a little bit like that:
 
