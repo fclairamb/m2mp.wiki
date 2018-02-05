@@ -39,7 +39,6 @@ They both support:
 Some sample client implementations:
 * M2MP
  * [C](https://github.com/fclairamb/m2mp-client-c)
- * [Go](https://github.com/fclairamb/m2mp/tree/master/go/m2mp-client)
  * [JME java](https://github.com/fclairamb/tc65lib/tree/master/tc65lib/src/org/javacint/control/m2mp)
 * ALIP
  * [Go](https://github.com/fclairamb/m2mp/tree/master/go/client-alip)
