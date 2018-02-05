@@ -260,7 +260,7 @@ To acknowledge a command:
 
 In the future commands could algo be acknowledge as a group by sending an acknowledge request.
 
-# Gateway behavior and sub equipements
+# Gateway behavior and sub equipements
 
 Any equipment can act as a gateway by encapsulating data of an sub-equipment in a channel name like this “_eq/[sub equipment identifier]” but this has never been used for the moment.
 
