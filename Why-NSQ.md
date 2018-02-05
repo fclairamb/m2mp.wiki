@@ -4,5 +4,5 @@
 * Very simple to use in a multi-datacenter environment
 * High performances
 
-## Cons:
+## Cons
 * Less features than actual message brokers. You simply send messages to a topic.
